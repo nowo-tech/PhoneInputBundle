@@ -86,7 +86,6 @@ make release-check   # cs-fix, phpstan, coverage, demo healthchecks
 - [Installation](docs/INSTALLATION.md)
 - [Configuration](docs/CONFIGURATION.md)
 - [Usage](docs/USAGE.md)
-- [Architecture: ports, extension points, Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [Contributing](docs/CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Changelog](docs/CHANGELOG.md)
@@ -99,6 +98,7 @@ make release-check   # cs-fix, phpstan, coverage, demo healthchecks
 
 ### Additional documentation
 
+- [Architecture: ports, extension points, Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [GitHub Actions CI requirements](docs/GITHUB_CI.md)
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
 - [FrankenPHP worker audit (`reset_kernel: false`)](docs/FRANKENPHP-WORKER-AUDIT.md)
