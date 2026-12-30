@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Nowo\PhoneInputBundle\DependencyInjection;
 
+use Nowo\PhoneInputBundle\Phone\NationalPhoneNumberChecker;
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
 use Symfony\Component\Config\Definition\ConfigurationInterface;
 
@@ -118,7 +119,7 @@ class Configuration implements ConfigurationInterface
                 ->end()
                 ->scalarNode('national_number_checker')
                     ->defaultNull()
-                    ->info('Service id of your own Nowo\\PhoneInputBundle\\Phone\\NationalPhoneNumberChecker. When set it is used for validation instead of libphonenumber and the bundled patterns, whatever use_libphonenumber says (since 1.7.0)')
+                    ->info('Service id of your own '.NationalPhoneNumberChecker::class.'. When set it is used for validation instead of libphonenumber and the bundled patterns, whatever use_libphonenumber says (since 1.7.0)')
                     ->validate()
                         ->ifTrue(static fn ($v): bool => null !== $v && (!\is_string($v) || '' === trim($v)))
                         ->thenInvalid('national_number_checker must be a non-empty service id or null')
